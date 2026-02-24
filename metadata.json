@@ -1,0 +1,8 @@
+{
+  "name": "AmarShop - Modern E-Commerce",
+  "description": "A feature-rich, responsive e-commerce platform tailored for the Bangladesh market, featuring BDT currency, Bengali/English support, and Gemini AI-powered product search.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
